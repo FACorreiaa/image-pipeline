@@ -1,1 +1,1 @@
-# image-pipeline
+# Image resize using Golang pipeline
